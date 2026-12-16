@@ -1,13 +1,13 @@
+![Orgalytics AI Insights for Google Search Console](.claude-plugin/icon.png)
+
 # Orgalytics AI Insights for Google Search Console
 
 <p>
-  <img src="https://img.shields.io/badge/version-0.2.0-1d4ed8" alt="Version">
+  <img src="https://img.shields.io/badge/version-0.2.1-1d4ed8" alt="Version">
   <img src="https://img.shields.io/badge/MCP-compatible-0f8a5f" alt="MCP compatible">
   <img src="https://img.shields.io/badge/auth-OAuth-7c3aed" alt="OAuth">
   <img src="https://img.shields.io/badge/read--only-6b6e86" alt="Read-only">
 </p>
-
-![Orgalytics AI Insights for Google Search Console banner](docs/images/banner.png)
 
 Connect Claude to the **Google Search Console MCP server** (`https://mcp.orgalytics.ai/mcp`) so you can pull performance reports with previous-period comparison, find growth opportunities near page one, check keyword cannibalization, and review sitemaps and your store's GSC Action Center — right from Claude.
 
@@ -23,7 +23,7 @@ This plugin is a **client**: it only connects to the hosted MCP server. It does 
 
 The first command that calls a tool opens the OAuth consent page in your browser. See [First connection](#first-connection).
 
-![Ask Claude for an SEO report — tools run, findings appear](docs/images/demo.gif)
+Ask Claude for an SEO report and the tools run in your conversation — findings appear inline, no dashboard needed.
 
 ## Contents
 
@@ -76,7 +76,7 @@ google-search-console/
 | `find_cannibalization` | Queries split across multiple own URLs, with a suggested owner. |
 | `get_action_center` | Insight reports and site health from the Orgalytics dashboard. |
 
-![Sample SEO performance report card](docs/images/report-preview.png)
+Each report renders as a single card: click, impression and CTR totals with period-over-period deltas, followed by a ranked table of top queries and pages.
 
 Numbers in the sample report are design-document sample data, not live metrics.
 
@@ -88,8 +88,6 @@ Numbers in the sample report are design-document sample data, not live metrics.
 4. Return to Claude — the tools now return live data.
 
 Once connected, the server exposes 9 read-only tools: `whoami`, `store_info`, `list_properties`, `list_sitemaps`, `search_analytics`, `compare_periods`, `get_growth_opportunities`, `find_cannibalization` and `get_action_center`. If a tool returns 401, run `/mcp` and complete the OAuth prompt.
-
-![First connection: install, /mcp, OAuth approval](docs/images/connect-preview.png)
 
 ## Skills (model-invoked)
 
