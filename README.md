@@ -13,7 +13,7 @@ Connect Claude to the **Google Search Console MCP server** (`https://mcp.orgalyt
 
 This plugin is a **client**: it only connects to the hosted MCP server. It does not change or redeploy any server code, so nothing in the existing GSC/app flow is affected.
 
-Install from the Claude plugin directory and connect your Google Search Console account when prompted. Details: https://mcp.orgalytics.ai/
+Add it from the Claude plugin directory and connect your Google Search Console account when prompted. Details: https://mcp.orgalytics.ai/
 
 The first time a tool runs, the OAuth consent page opens in your browser. See [First connection](#first-connection).
 
@@ -27,7 +27,6 @@ Ask Claude for an SEO report and the tools run in your conversation — findings
 - [Skills (model-invoked)](#skills-model-invoked)
 - [Commands (slash commands)](#commands-slash-commands)
 - [Agent](#agent)
-- [Install](#install)
 - [Privacy](#privacy)
 - [Troubleshooting](#troubleshooting)
 
@@ -37,7 +36,7 @@ Ask Claude for an SEO report and the tools run in your conversation — findings
 google-search-console/
 ├── .claude-plugin/
 │   ├── plugin.json              # Plugin manifest
-│   └── marketplace.json         # Marketplace entry so it installs via /plugin
+│   └── marketplace.json         # Marketplace entry so the directory can list it
 ├── commands/                    # Guided workflows (one per task)
 │   ├── report.md                # Performance report: search_analytics + compare_periods
 │   ├── opportunities.md         # Growth opportunities: get_growth_opportunities + get_action_center
@@ -75,7 +74,7 @@ Numbers in the sample report are design-document sample data, not live metrics.
 
 ## First connection
 
-1. After install, open Claude's connect screen and confirm the Orgalytics server is listed.
+1. After adding the plugin, open Claude's connect screen and confirm the Orgalytics server is listed.
 2. The first tool call opens the Orgalytics connect page in your browser.
 3. Sign in with Google and approve the Search Console scopes.
 4. Return to Claude — the tools now return live data.
